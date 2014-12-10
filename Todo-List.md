@@ -1,6 +1,6 @@
 TODO
 ====
-- Everything
+- **Everything**
 
 More specifically:
 - Create main game engine
@@ -12,11 +12,19 @@ More specifically:
 - Create chat simulation
     - Code the basic constant chat stream.
         - Grab a few names from the chat and have them say basic things.
+        - Implement user name selection, with proper 5 second timeout for users being able to speak.
+        - Implement donger and Twitch Emote replacement
         - Implement the "chat leaders" which will give directions to major points of interest.
-        - Implement the donger 
     - Implement the "Context System"
         - Implement the "Bohemian Rhapsody" meme, as a test of the system.
         - Implement the "Kappa = Grey Face (no spacerino)" meme, as a test of the system.
         - Implement the "Error Riot" system, so that the chat riots when there is a fatal error.
+        - Implement the "Dance Riot" context.
+        - Implement random <message deleted>, with "rip user" chat context.
     - Run through chat logs to grab lines and responses from the actual chat for various events
+- Couple the game engine and chat system
+    - Location in-game puts Chat Contexts into effect.
+    - Talking to someone puts Chat Contexts into effect.
+    - Lack of movement in-game causes chat-caused random movement and/or riots.
+    - Ability to enter movement commands via the chat.
 
