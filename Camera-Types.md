@@ -23,17 +23,26 @@ Type: `gen4`
 
 This type of camera is used to emulate the style of map seen in Generation 4 games. It looks down on the map at a fixed angle, usually 45 degrees or so, with a perspective projection. The player remains at the center of the camera. 
 
-The camera is allowed to shift at discrete points on the map indicated by a collision layer shift (that is, a special camera angle can be defined for each collision layer), but this camera always looks at the player character, and the only things that can be defined are distances in X, Y, and Z from the player. The camera will cut from one angle to the other (or rather, rendering will switch to another camera which is placed at the defined angle for the given layer) when the player character switches to another collision layer.
+The camera is allowed to shift at discrete points on the map ~~indicated by a collision layer shift (that is, a special camera angle can be defined for each collision layer), but this camera always looks at the player character, and the only things that can be defined are distances in X, Y, and Z from the player.~~ The camera will cut from one angle to the other (or rather, rendering will switch to another camera which is placed at the defined angle for the given layer) when the player character switches to another ~~collision layer~~.
+
+UPDATE: The cameras will be event controlled: when stepping onto a special "camera switch" event, the rendering will cut to another camera.
 
 Maps with this kind of camera should be set up to accommodated all the defined angles for the cameras. Gen 4 maps do not need to screen with black the background around the model's edges unless there are undesired angles the camera sees. As with all models, only the front face is rendered, so planes with minimal modeled detail can be used as fourth walls when needed, but more often than not, should not be modeled.
 
-Keep in mind also that the Actor engine in this mode will not take into account the camera angle when rendering the direction actors are facing, so the camera should not deviate very far from pointing along +z.
+~~Keep in mind also that the Actor engine in this mode will not take into account the camera angle when rendering the direction actors are facing, so the camera should not deviate very far from pointing along +z.~~
 
 ```json
 "camera" : {
 	"type" : "gen4",
+	"cameras": {
+		0: {
+			"position": [0, 6, 6],
+			"fixedCamera" : false,
+			"behavior": "followPlayer"
+		}
+	},
 	"layers" : {
-		1 : [0, 10, -10],
+		1 : 0,
 		2 : [-5, 10, -8],
 	}
 }

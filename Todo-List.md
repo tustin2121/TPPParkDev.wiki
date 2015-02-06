@@ -1,11 +1,29 @@
-- **Everything**
+- Loading Screen Ajax animation
+- Dorito Dungeon
+- Chat simulation (see below)
+- Pause Menu
+    - Confirm Dialog as well
+- Infodex
+    - Saving / Loading
+    - Index of Pages
+    - Compiling the zip for it
+    - Marking Seen / Found
+- More sprites!
+- Finish eSouthSurldab
+    - Finish Modelling buildings
+- iCrystalFlats
+- Finish iChurchOfHelix
+    - The Alter and the Alter Cloth need proper textures
+    - Fill out the room with events
 
+
+OLD LIST:
 More specifically:
 - Create main game engine
-    - Create a basic engine with THREE.js that emulates Pokemon Gen 4 and Gen 5 graphics.
+    - ~~Create a basic engine with THREE.js that emulates Pokemon Gen 4 and Gen 5 graphics.~~
         - ~~Basic ability to display a 3D world.~~
-        - Basic ability to walk around said 3D world without clipping through the ground.
-        - Basic ability to bump into walls in the 3D world.
+        - ~~Basic ability to walk around said 3D world without clipping through the ground.~~
+        - ~~Basic ability to bump into walls in the 3D world.~~
     - Make the engine also handle Gen 3 2D graphics with an Orthographic camera setup.
 - Create chat simulation
     - Code the basic constant chat stream.
