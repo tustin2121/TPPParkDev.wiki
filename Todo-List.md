@@ -15,6 +15,23 @@
 - Finish iChurchOfHelix
     - The Alter and the Alter Cloth need proper textures
     - Fill out the room with events
+- The Following sprites need editing:
+    - Need extra animations defined:
+        - Agent006.pokemon (kissing anim)
+        - Isaac.pokemon (tears)
+    - Need rotation origin repositioned:
+        - PrinceOmelette.pokemon (cape pushes sprite up)
+        - BirdJesus.pokemon (tail pushes sprite up)
+        - Katie.pokemon (tail pushes sprite high, but supposed to fly anyway)
+    - Shadow adjusted due to size:
+        - GMann.pokemon
+        - FaithfulForce.leader (also flip him already...)
+        - Zexxy.pokemon
+        - PeterSparker.pokemon
+        - Flaredoof.pokemon (also height adjust)
+        
+        
+        
 
 
 OLD LIST:
